@@ -1,0 +1,269 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Style header */
+header {
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Header sticky */
+.sticky {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Style du logo et du titre */
+.tichef{
+    font-size: 24px;
+    color: #f07a4a;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+}
+
+.p-hover {
+    color: #000000;
+    transition: color 0.3s;
+}
+
+.p-hover:hover {
+    color: #f07a4a;
+}
+
+/* Style du menu de navigation */
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header a {
+    text-decoration: none;
+    color: #000000;
+    font-weight: bold;
+}
+header a:hover {
+    color: #f07a4a;
+}
+header button {
+    background-color: #f07a4a;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+header button:hover {
+    background-color: #000000;
+}
+
+h1 {
+    color: #f07a4a;
+    text-align: center;
+}
+
+/* Style main */
+main {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+/* Style des recettes */
+#recettes-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+
+/* Style de la recette */
+.recette {
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+}
+
+/* Style de l'image de la recette */
+.recette-image {
+    flex-shrink: 0;
+    width: 300px;
+}
+
+/* Style de l'image principale de la recette */
+.recette-image-principale {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* Style du titre de la recette sur l'image */
+.recette-titre-image {
+    background-color: #f28d5d;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Style des miniatures de la recette */
+.recette-miniatures {
+    display: flex;
+    gap: 10px;
+}
+
+/* Style de chaque miniature de la recette */
+.recette-miniature {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Style du contenu de la recette */
+.recette-contenu {
+    flex-grow: 1;
+}
+
+/* Style du titre de la recette */
+.recette-titre {
+    color: #f07a4a;
+    font-size: 24px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Style des boutons de la recette */
+.recette-boutons {
+    display: flex;
+    gap: 10px;
+}
+
+/* Style des boutons individuels de la recette */
+.recette-bouton {
+    background-color: #f9d8c8;
+    border: none;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.recette-bouton:hover {
+    background-color: #f07a4a;
+    color: white;
+}
+
+/* Style des métadonnées de la recette */
+.recette-meta {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 15px;
+    color: #f07a4a;
+    font-weight: bold;
+}
+
+/* Style des détails de la recette */
+.recette-details {
+    display: flex;
+    gap: 20px;
+}
+
+/* Style de chaque colonne de la recette */
+.recette-colonne {
+    flex: 1;
+}
+
+/* Style du titre de chaque colonne de la recette */
+.recette-colonne h3 {
+    color: #f07a4a;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+/* Style de la description de la recette */
+.recette-description {
+    color: #000000;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+
+/* Style de la liste des ingrédients de la recette */
+.recette-ingredients {
+    list-style: none;
+    color: #000000;
+    line-height: 1.8;
+}
+
+/* Style de chaque ingrédient de la recette */
+.recette-ingredients li {
+    margin-bottom: 8px;
+}
+
+/* Style de la liste des étapes de la recette */
+.recette-etapes {
+    list-style: none;
+    color: #000000;
+    line-height: 1.8;
+}
+
+/* Style de chaque étape de la recette */
+.recette-etapes li {
+    margin-bottom: 12px;
+}
+
+/* Style du point avant chaque étape de la recette */
+.recette-etapes li:before {
+    content: "• ";
+    color: #f07a4a;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+/* affichage responsive */
+@media (max-width: 768px) {
+    .recette {
+        flex-direction: column;
+    }
+
+    .recette-image {
+        width: 100%;
+    }
+
+    .recette-details {
+        flex-direction: column;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
